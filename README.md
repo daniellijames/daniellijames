@@ -1,28 +1,17 @@
-### System Status: `Online` 🟢
+## Daniel Li James
 
-**User:** Daniel Li James
-<br>
-**Role:** COO @ Arijentek Solution
-<br>
-**Location:** India (IST)
+**Local AI Infrastructure Engineer** · India · remote (overlaps US and EU hours)
 
----
+I run open-weight LLMs and image/video models on company-owned GPUs, so teams can move their AI workloads off per-token cloud APIs. My day-to-day:
 
-### 🛠️ Technical Stack
+- **LLM inference:** vLLM and llama.cpp serving, tensor parallelism, KV and prefix caching, speculative decoding, long-context (128K) workloads, throughput benchmarking
+- **Gateway:** LiteLLM in front of every model, one OpenAI-compatible endpoint with per-key access
+- **Image and video:** ComfyUI on NVIDIA GPUs passed through to isolated containers
+- **Platform:** Proxmox VE, LXC, Docker, systemd, GPU passthrough (VFIO), SD-WAN and WireGuard, Linux
+- **Automation:** n8n pipelines, MCP servers, Open WebUI, AI coding agents
 
-| Domain | Protocol / Modules |
-| :--- | :--- |
-| **Networking** | ![Cisco](https://img.shields.io/badge/Cisco-Packet_Tracer-1BA0D7?style=flat-square) ![Active Directory](https://img.shields.io/badge/Active_Directory-Config-blue?style=flat-square) ![VPN](https://img.shields.io/badge/VPN-Secure_Access-critical?style=flat-square) |
-| **Security** | ![IoT](https://img.shields.io/badge/IoT-Security_Systems-lightgrey?style=flat-square) ![Facial Rec](https://img.shields.io/badge/Biometrics-Facial_Rec-red?style=flat-square) ![Access](https://img.shields.io/badge/Access-Protocols-green?style=flat-square) |
-| **Audio Eng** | ![Signal](https://img.shields.io/badge/Audio-Signal_Processing-orange?style=flat-square) ![Network Audio](https://img.shields.io/badge/Network-Audio_Integration-yellow?style=flat-square) |
-| **Enterprise** | ![Odoo](https://img.shields.io/badge/ERP-Odoo-714B67?style=flat-square) ![Azure](https://img.shields.io/badge/Cloud-Azure-0078D4?style=flat-square) ![Ops](https://img.shields.io/badge/Ops-IT_Operations-333?style=flat-square) |
+Most of my work lives in private company repositories. Public projects on Kubernetes-based LLM serving and inference benchmarking are on the way.
 
----
+**Stack:** vLLM · llama.cpp · LiteLLM · ComfyUI · CUDA · ROCm · Proxmox · Docker · n8n · Python · Bash
 
-### ⚡ Current Process
-> Building infrastructure & scaling operations.
-
-<br>
-
-[![](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin)]([https://linkedin.com/in/daniellijames/](https://linkedin.com/in/daniellijames/))
-[![](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=outlook)](mailto:daniel@arijentek.com)
+[LinkedIn](https://www.linkedin.com/in/daniel-li-james/)
