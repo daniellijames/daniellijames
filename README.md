@@ -1,6 +1,4 @@
-## Daniel Li James
-
-**Local AI Infrastructure Engineer** · India · remote (overlaps US and EU hours)
+<img src="./assets/terminal-header.svg" alt="Daniel Li James, Local AI Infrastructure Engineer. Self-hosted LLM inference, GPU platforms, AI automation. India, remote." width="100%">
 
 I run open-weight LLMs and image/video models on company-owned GPUs, so teams can move their AI workloads off per-token cloud APIs. My day-to-day:
 
@@ -11,7 +9,5 @@ I run open-weight LLMs and image/video models on company-owned GPUs, so teams ca
 - **Automation:** n8n pipelines, MCP servers, Open WebUI, AI coding agents
 
 Most of my work lives in private company repositories. Public projects on Kubernetes-based LLM serving and inference benchmarking are on the way.
-
-**Stack:** vLLM · llama.cpp · LiteLLM · ComfyUI · CUDA · ROCm · Proxmox · Docker · n8n · Python · Bash
 
 [LinkedIn](https://www.linkedin.com/in/daniel-li-james/)
